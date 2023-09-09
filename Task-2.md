@@ -6,7 +6,9 @@
 * Ormanji Piotr
 ### Product description
 
-E.g. My Custom Printer is a mobile app for office workers to quickly print documents from a smartphone over wifi or bluetooth. … 
+The need for a new taxi service is manifested in the desire of users to get a more convenient, reliable and innovative way of ordering and using transport, taking into account modern technologies and high safety standards.
+The goal of the taxi web application is to create a centralized and intuitive solution that meets the needs of both customers and drivers in the field of transportation service.
+The scope of the web application encompasses user and driver management, order initiation and fulfillment, customer support, and payment processing. Additionally, it considers the flexibility of drivers using their own vehicles or those from the taxi service's fleet, and the classification of vehicles based on their models. The application also calculates the cost of orders dynamically based on various parameters.
 
 ### Similar systems
 
