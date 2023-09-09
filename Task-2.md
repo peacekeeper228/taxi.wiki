@@ -16,13 +16,13 @@ Yandex Taxi, Uber, Maxim, InDriver, ...
 
 ### Feature list 
 
-1. Авторизация пользователя. Пользователь может зайти и зарегистрироваться в приложении.
-2. Регистрация водителя. Водитель может регистрироваться в сервисе такси.
-3. Управление заказом такси. Пользователь задает начальные и конечные точки маршрута и инициирует заказ. 
-4. Поиск свободного водителя. После заказа происходит поиск водителя, который будет осуществлять заказ.
-5. Использование машины. Водитель может использовать как свою машину для выполнения заказов, так и брать машину на время работы из таксопарка 
-6. Поддержка. Пользователь и водитель могут обращаться в поддержку для решения спорных ситуаций
-7. Оплата. Пользователь осуществляет оплату заказа по оказанию услуг в пользу сервиса. Оплата работы водителей на основе выполненных заказов.
-9. Классы машин. Каждая машина имеет свой класс, который зависит от модели машины
-10. Расчет стоимости заказа. Стоимость заказа рассчитывается от времени, погоды и класса машины
-11. Отслеживание водителей. Координаты местонахождения водителей передаются в сервис и видны пользователям 
+1. **User Authentication**: Users can log in and register within the web-application.
+2. **Driver Registration**: Drivers can register within the taxi service.
+3. **Taxi Order Management**: Users specify the starting and ending points of their routes and initiate orders.
+4. **Driver Search**: After an order is placed, a search for an available driver is conducted to fulfill the order.
+5. **Vehicle Usage**: Drivers can use their own cars for orders or temporarily rent a vehicle from the taxi fleet.
+6. **Customer Support**: Both users and drivers can contact customer support to resolve disputes or issues.
+7. **Payment**: Users make payments for the services. Drivers are paid based on completed orders.
+8. **Vehicle Classes**: Each vehicle is categorized based on its model.
+9. **Order Cost Calculation**: The cost of an order is calculated considering factors like time, weather, and vehicle class.
+10. **Driver Tracking**: Driver locations are transmitted to the service and visible to users.
