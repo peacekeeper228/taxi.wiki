@@ -1,4 +1,4 @@
-# Product name
+# Taxi
 ### List of team members
 * Chistobaev Daniil
 * Kostomarov Nikita
