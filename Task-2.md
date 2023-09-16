@@ -26,3 +26,6 @@ Yandex Taxi, Uber, Maxim, InDriver, ...
 8. **Vehicle Classes**: Each vehicle is categorized based on its model.
 9. **Order Cost Calculation**: The cost of an order is calculated considering factors like time, weather, and vehicle class.
 10. **Driver Tracking**: Driver locations are transmitted to the service and visible to users.
+
+### Presentation link
+https://docs.google.com/presentation/d/1pGkETI7gt0ywTlBpB-Jve5yzmjhTj1srNnd5jzsBmgg/edit#slide=id.p
