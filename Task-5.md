@@ -60,6 +60,6 @@
 </table>
 <h2>Presentation</h2>
 Presentation link: 
-https://docs.google.com/presentation/d/1nz1I-b2Pz4FkuFpvMMTE8ov8xUE70zjIOFHQdiUl3Kk/edit#slide=id.gedd9ff9bd3_0_10
+<a href="https://docs.google.com/presentation/d/1nz1I-b2Pz4FkuFpvMMTE8ov8xUE70zjIOFHQdiUl3Kk/edit#slide=id.gedd9ff9bd3_0_10"> link</a>
 
 
