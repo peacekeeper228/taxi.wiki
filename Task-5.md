@@ -58,6 +58,8 @@
         </tr>
     </tbody>
 </table>
-![Use case drawio](https://github.com/peacekeeper228/taxi/assets/104778599/b232ecba-64a5-4a26-85a7-21ccb3005b14)
+<h2>Presentation</h2>
+Presentation link: 
+https://docs.google.com/presentation/d/1nz1I-b2Pz4FkuFpvMMTE8ov8xUE70zjIOFHQdiUl3Kk/edit#slide=id.gedd9ff9bd3_0_10
 
 
