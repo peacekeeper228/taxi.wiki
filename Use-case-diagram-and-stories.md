@@ -16,7 +16,7 @@ After completing the order, the driver completes the order
 The buyer pays for his order
 
 ### Use case - Trip refund
-Example of use: Trip refund
+
 Actor: Customer, customer service
 
 Prerequisites:
