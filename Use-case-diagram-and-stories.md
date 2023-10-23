@@ -15,6 +15,41 @@ After completing the order, the driver completes the order
 5. Order payment
 The buyer pays for his order
 
+### Use case - Trip refund
+Example of use: Trip refund
+Actor: Customer, customer service
+
+Prerequisites:
+
+A person is registered and logged into the cab app.
+Wants to make a refund for a trip that ended unexpectedly .
+Main Flow:
+
+1) Person registered as a customer.
+2) Customer creates a ticket in customer service.
+3) Customer creates a ticket for a refund.
+4) Support worker starts working on the ticket.
+5) Support worker asks clarifying questions.
+6) Customer responds to support worker.
+7) Support worker approves the refund.
+8) A refund to the customer occurs.
+9) The support worker closes the ticket.
+
+
+Prerequisites:
+A person is registered and logged into the cab app.
+Wants to make a refund for a trip that successfully ended.
+Alternate flow:
+
+1) Person registered as a customer.
+2) Customer creates a support ticket.
+3) Customer creates a ticket for a refund.
+4) Support worker starts working on the request.
+5) Support worker asks clarifying questions.
+6) Customer responds to support worker.
+7) Support worker rejects the return.
+8) Support worker closes the ticket.
+
 ### Use case - returning forgotten thing
 1. Login to the app
 When a customer needs to return a forgotten item in a previous taxi order, he uses the support service. To do this, he registers (enters) the taxi application as a user. The driver, for his part, also registers (enters the application).
