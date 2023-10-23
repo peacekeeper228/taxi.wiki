@@ -6,10 +6,10 @@ When a client needs to get from one point to another, he wants to get there fast
 Then the user creates an order, specifying the necessary parameters – the start and end point of the trip (is it necessary to describe in detail?).
 Alternative scenario – the user chooses a taxi class.
 3. Acceptance of the order by the driver  
-Positive scenario  
-The driver, for his part, accepts the order  
-Negative scenario  
-The driver rejects the order  
+Positive scenario <br />
+The driver, for his part, accepts the order <br />
+Negative scenario <br />
+The driver rejects the order
 4. Order completion
 After completing the order, the driver completes the order
 5. Order payment
