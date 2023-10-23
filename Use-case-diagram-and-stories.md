@@ -77,3 +77,37 @@ The user creates a ticket with a description of the problem. A support employee 
 A support employee contacts the driver and clarifies all the necessary details from him.
 4. Item return control
 The service employee, contacting the client and the driver alternately, controls the transfer of the item, after which he closes the ticket
+
+### Use case - Adding driver's car
+Acting Person: Driver, Customer Service
+
+Prerequisites:
+
+A person is registered and logged into the cab app.
+Wants to register his new car.
+Main Flow:
+
+1) Person registered as a driver.
+2) Driver creates a ticket in customer service.
+3) Driver creates a ticket to add a car.
+4) Support worker starts working on the ticket.
+5) Support worker contacts driver for clarification.
+6) Driver responds to support worker.
+7) The support worker approves the addition of the car.
+8) The car is added to the system with a link to the driver.
+9) The support worker closes the ticket.
+
+
+Prerequisites:
+A person is registered and logged into the cab app.
+Wants to register his new car, but does so incorrectly.
+Alternate flow:
+
+1) Person registered as a driver.
+2) Driver creates a ticket in the helpdesk.
+3) Driver creates a ticket to add a car.
+4) Support worker starts working on the ticket.
+5) Support worker contacts driver for clarification.
+6) Driver responds to support worker.
+7) Support worker denies adding the car.
+8) Support worker closes the ticket.
