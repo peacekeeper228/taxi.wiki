@@ -1,14 +1,23 @@
 ![use cases](https://github.com/peacekeeper228/taxi/blob/main/Use%20case%20(1).png)
 ### Use case - making order
+
+Actor: Customer, Driver
+
+Prerequisites:
+
+A person may be registered or not. In first case he is not logged into the cab app.
+He needs to get from one point to another one.
+Main Flow:
+
 1. Login to the app
-When a client needs to get from one point to another, he wants to get there faster. To do this, he registers (enters) the taxi application as a user. The driver, for his part, also registers (enters the application).
+When a client needs to get from one point to another one, he wants to get there faster. To do this, he registers (enters) the taxi application as a user. The driver, for his part, also registers (enters the application).
 2. Creating an order
 Then the user creates an order, specifying the necessary parameters – the start and end point of the trip (is it necessary to describe in detail?).
 Alternative scenario – the user chooses a taxi class.
 3. Acceptance of the order by the driver  
-Positive scenario <br />
+a) Positive scenario <br />
 The driver, for his part, accepts the order <br />
-Negative scenario <br />
+b) Negative scenario <br />
 The driver rejects the order
 4. Order completion
 After completing the order, the driver completes the order
@@ -22,7 +31,7 @@ Actor: Customer, customer service
 Prerequisites:
 
 A person is registered and logged into the cab app.
-Wants to make a refund for a trip that ended unexpectedly .
+Wants to make a refund for a trip that ended unexpectedly.
 Main Flow:
 
 1) Person registered as a customer.
@@ -51,6 +60,15 @@ Alternate flow:
 8) Support worker closes the ticket.
 
 ### Use case - returning forgotten thing
+
+Actor: Customer, Driver, Support worker
+
+Prerequisites:
+
+A person is registered but not logged into the cab app.
+He needs to return thing he forgot in the previous trip.
+Main Flow:
+
 1. Login to the app
 When a customer needs to return a forgotten item in a previous taxi order, he uses the support service. To do this, he registers (enters) the taxi application as a user. The driver, for his part, also registers (enters the application).
 2. Creating a ticket
