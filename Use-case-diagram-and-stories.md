@@ -5,12 +5,22 @@ When a client needs to get from one point to another, he wants to get there fast
 2. Creating an order
 Then the user creates an order, specifying the necessary parameters – the start and end point of the trip (is it necessary to describe in detail?).
 Alternative scenario – the user chooses a taxi class.
-3. Acceptance of the order by the driver
-Positive scenario
-The driver, for his part, accepts the order
-Negative scenario
-The driver rejects the order
+3. Acceptance of the order by the driver  
+Positive scenario  
+The driver, for his part, accepts the order  
+Negative scenario  
+The driver rejects the order  
 4. Order completion
 After completing the order, the driver completes the order
 5. Order payment
 The buyer pays for his order
+
+### Use case - returning forgotten thing
+1. Login to the app
+When a customer needs to return a forgotten item in a previous taxi order, he uses the support service. To do this, he registers (enters) the taxi application as a user. The driver, for his part, also registers (enters the application).
+2. Creating a ticket
+The user creates a ticket with a description of the problem. A support employee contacts him and clarifies all the necessary details. The user responds to him.
+3. Ticket refinement
+A support employee contacts the driver and clarifies all the necessary details from him.
+4. Item return control
+The service employee, contacting the client and the driver alternately, controls the transfer of the item, after which he closes the ticket
