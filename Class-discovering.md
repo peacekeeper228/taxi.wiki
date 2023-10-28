@@ -1,3 +1,4 @@
+<h2>Class candidates</h2>
 <table border="">
     <thead>
         <tr>
