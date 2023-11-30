@@ -1,0 +1,1 @@
+[Link](https://drive.google.com/file/d/14RcgtfZ0rYZYcPSps5bKNGdXivp719m2/view?usp=sharing) to .yaml file with OpenAPI specification.
